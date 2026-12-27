@@ -8,11 +8,11 @@
 
 > She typed from 2:13 to 2:17, stopped, and I told the kitchen ceiling fan 'I'm fine.' I never told her.
 
-102 / 140 characters.
+102 of 140 characters, re-tested after revision.
 
 ## Why this works
 
-One gag only: four minutes of typing dots that vanish. The precise 2:13–2:17 window is the receipt, the kitchen ceiling fan is the believable personal detail — the only audience awake to hear the rehearsed "I'm fine" — and the short-knife ending leaves the tension unreleased: she never heard it.
+A single gag, held tight: dots that typed for four minutes and then vanished. The 2:13–2:17 window is the receipt nobody rounds off, and the kitchen ceiling fan is the only audience awake at that hour — it hears the rehearsed "I'm fine" so she never has to. The last four words cut and stop; nothing gets resolved, which is exactly the feeling the brief asks for.
 
 ## Run
 
